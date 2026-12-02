@@ -6,7 +6,7 @@ assertk = "0.28.1"
 #noinspection UnusedVersionCatalogEntry
 compileSdk = "37"
 junitJupiter = "6.1.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 # Used in tests
 #noinspection UnusedVersionCatalogEntry
 ktjni = "1.0.0-SNAPSHOT"
