@@ -20,7 +20,7 @@ internal fun Project.configureKotlinMultiplatform() = pluginManager.withPlugin("
   kotlinExtension.targets.withType(KotlinJvmTarget::class.java).configureEach jvmTarget@{
     compilations.configureEach {
       registerKtjniTask("${target.name}${name.titleCase}", output.classesDirs).configure {
-        @Suppress("Deprecation")
+        @Suppress("Deprecation_Error")
         enabled = !this@jvmTarget.withJavaEnabled
       }
     }
